@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSA Track — Carrier Compliance Monitoring</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --color-bg: #f8f9fb;
+      --color-surface: #ffffff;
+      --color-text: #1a2332;
+      --color-text-muted: #5a6578;
+      --color-accent: #1e4d8c;
+      --color-accent-hover: #163a6b;
+      --color-border: #e2e6ed;
+      --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 1.25rem 2rem;
+      background: var(--color-surface);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .logo {
+      font-size: 1.125rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--color-accent);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.5rem;
+    }
+
+    .hero {
+      max-width: 640px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      background: #e8eef6;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      margin-bottom: 1.25rem;
+    }
+
+    .description {
+      font-size: 1.125rem;
+      color: var(--color-text-muted);
+      margin-bottom: 2rem;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      background: var(--color-accent);
+      border: none;
+      padding: 0.875rem 2rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--color-accent-hover);
+    }
+
+    footer {
+      padding: 1.5rem 2rem;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--color-text-muted);
+      border-top: 1px solid var(--color-border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">CSA Track</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="badge">Compliance Monitoring</span>
+      <h1>Stay ahead of CSA scores and carrier risk</h1>
+      <p class="description">
+        CSA Track gives freight carriers and safety managers a single dashboard to monitor
+        Compliance, Safety, Accountability (CSA) scores, BASIC categories, and inspection trends.
+        Catch issues early, reduce violations, and keep your fleet audit-ready without digging
+        through scattered reports.
+      </p>
+      <button type="button" class="btn">Request Access</button>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 CSA Track. All rights reserved.
+  </footer>
+</body>
+</html>
